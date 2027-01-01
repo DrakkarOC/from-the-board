@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "product": "From the board",
+  "version": "0.35",
+  "revision": 1,
+  "file": "From the board 0.35.exe",
+  "sha256": "33246f600b0197fdf134752d50c30f12391219c1701cce77989e9bcd541fa633",
+  "bytes": 111139016,
+  "notes": "From the board в альфе. В исправленной сборке 0.35 надпись ERROR//LAB расположена над значком игры на обеих заставках. Номер игры не менялся.",
+  "parts": 4,
+  "archiveBytes": 43679583,
+  "archiveSha256": "25525b266a2084072c2bc2a9a53d7ca188a37ce62619a1cfb3ad79928b39321c"
+}
