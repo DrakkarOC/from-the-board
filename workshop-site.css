@@ -101,3 +101,12 @@ h2 {color:var(--gold);font-size:clamp(1.35rem,3vw,1.83rem);line-height:1.25;marg
   *,*::before,*::after {animation:none!important;transition:none!important}
   .work-art {transform:none}
 }
+
+.requirements {margin-block:24px}
+.specs {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px 20px;margin-block:15px}
+.specs div {border-top:1px solid var(--line);padding-block:7px}
+.specs dt {color:var(--mint);font:700 .77rem/1.6 var(--mono);letter-spacing:.02em}
+.specs dd {margin:3px 0 0;color:var(--text);line-height:1.45}
+.spec-note {font-size:.88rem}
+@media(max-width:680px){.specs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:400px){.specs{grid-template-columns:1fr}}
