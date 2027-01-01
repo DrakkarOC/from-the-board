@@ -1,2 +1,3 @@
-# from-the-board
-From the board — Windows launcher, updates and workshop guide.
+# From the board
+
+Публичная страница проекта: лаунчер для Windows, готовый выпуск игры и справочник. Исходный код игры и сохранения в репозиторий не входят.

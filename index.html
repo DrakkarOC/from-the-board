@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>From the board · Лаунчер и справочник</title>
+<meta name="description" content="From the board — хардкорная песочница о сборке и программировании плат. Лаунчер и справочник для Windows.">
+<link rel="stylesheet" href="style.css"></head>
+<body><main>
+<header><span>FROM THE BOARD / МАСТЕРСКАЯ</span><span>WINDOWS X64</span></header>
+<h1>From the board</h1>
+<p class="intro">Хардкорная песочница про пайку плат, сигналы и прошивку микроконтроллеров.</p>
+<section class="release" aria-labelledby="latest">
+<h2 id="latest">Скачать для Windows</h2>
+<p>С сайта скачивается только лаунчер. Он проверит обновления, скачает и установит игру. Аккаунт не нужен.</p>
+<a class="download" href="./From-the-board-Launcher-1.3.exe" download="From the board Launcher 1.3.exe">Скачать лаунчер</a>
+<p class="small">Лаунчер 1.3 · игра 0.33</p>
+<ol class="steps"><li>Запусти скачанный лаунчер.</li><li>Нажми «Установить», когда появится версия игры.</li><li>После установки нажми «Играть».</li></ol>
+</section>
+<section class="guide" aria-labelledby="guide">
+<h2 id="guide">Книга мастера</h2>
+<p>База для первой сборки. Сложные схемы придумываешь сам.</p>
+<figure><img src="cover.webp" alt="Главное меню From the board" width="1280" height="760" loading="lazy"><figcaption>Главное меню. Выбери «Песочница» для свободной сборки.</figcaption></figure>
+<details open><summary>Посмотри, как устроена мастерская</summary>
+<ol class="steps">
+<li>Открой «Плата → Открыть демо-схему». Слева каталог деталей, по центру монтажное поле.</li>
+<li>В режиме «Пайка» щёлкай по двум выводам. Кнопка «Запустить» включает симуляцию.</li>
+<li>Нажми кнопку на плате и проверь, что светодиод реагирует. При сбое открой «Подробнее».</li>
+</ol>
+<figure><img src="signals.webp" alt="Мастерская From the board при активном сигнале" width="1280" height="760" loading="lazy"></figure>
+<video controls preload="none" poster="workshop.webp" aria-label="Видео: мастерская и живой сигнал"><source src="workshop.mp4" type="video/mp4"></video>
+</details>
+<details><summary>Первая прошивка контроллера</summary>
+<p>Открой прошивку через ПКМ по MCU. Код выполняется по кругу. Для мигания подай питание на MCU, подключи LED через резистор к D3 и запиши команды:</p>
+<pre><code>write D3 HIGH
+wait 400
+write D3 LOW
+wait 400</code></pre>
+<p>Нажми «Прошить выбранный MCU», затем «Запустить».</p>
+<figure><img src="firmware_native.webp" alt="Редактор прошивки From the board" width="1280" height="760" loading="lazy"></figure>
+<video controls preload="none" poster="firmware_native.webp" aria-label="Видео: прошивка и инструменты"><source src="editor.mp4" type="video/mp4"></video>
+</details>
+</section>
+</main></body></html>
