@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="From the board — хардкорная песочница про пайку плат, сигналы и прошивку микроконтроллеров. Скачай лаунчер для Windows."><title>From the board · Паяй. Прошивай. Проверяй.</title><link rel="stylesheet" href="./workshop-site.css"><script defer src="./workshop-motion.js"></script></head><body>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="From the board — хардкорная песочница про пайку плат, сигналы и прошивку микроконтроллеров. Скачай лаунчер для Windows."><title>From the board · Паяй. Прошивай. Проверяй.</title><link rel="stylesheet" href="./workshop-site-v2.css"><script defer src="./workshop-motion.js"></script></head><body>
 <a class="skip" href="#content">К содержанию</a>
 <header class="top shell">
   <a class="identity" href="./" aria-label="From the board — главная"><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><rect x="1" y="1" width="24" height="24" rx="4" fill="#192d31" stroke="#78b39b"/><path d="M5 19h4l7-12h5" stroke="#91dab1" fill="none" stroke-width="1.5"/><circle cx="5" cy="19" r="2" fill="#e7bd77"/><circle cx="21" cy="7" r="2" fill="#e7bd77"/></svg><span>FROM THE BOARD</span></a>
@@ -54,18 +54,20 @@
     <article><span>02 / ПРОШИВКА</span><h3>Задай логику</h3><p>Прошей выбранный микроконтроллер. Считывай входы, управляй выходом и настраивай задержки.</p></article>
     <article><span>03 / ДИАГНОСТИКА</span><h3>Проверь сигнал</h3><p>Запусти симуляцию, проследи HIGH и LOW на проводах и исправь ошибки. Готовые схемы дают базу, сложные придумываешь сам.</p></article>
   </div></section>
-  <section class="help-panel requirements" id="requirements" aria-labelledby="requirements-title">
-    <p class="eyebrow">ПЕРЕД УСТАНОВКОЙ / WINDOWS</p>
-    <h2 id="requirements-title">Системные требования</h2>
+  <section class="requirements" id="requirements" aria-labelledby="requirements-title">
+    <div class="spec-head">
+      <div><p class="eyebrow">ПЕРЕД УСТАНОВКОЙ</p><h2 id="requirements-title">Системные требования</h2></div>
+      <span class="spec-tag">WINDOWS X64 <b>0.34</b></span>
+    </div>
     <dl class="specs">
-      <div><dt>Система</dt><dd>Windows 10 или 11, 64-битная</dd></div>
-      <div><dt>Процессор</dt><dd>Intel или AMD x86-64 с SSE4.2</dd></div>
-      <div><dt>Графика</dt><dd>OpenGL 3.3, можно встроенную</dd></div>
-      <div><dt>Оперативная память</dt><dd>От 4 ГБ, ориентир</dd></div>
-      <div><dt>Место на диске</dt><dd>300 МБ свободно для одной версии и установки</dd></div>
-      <div><dt>Подключение</dt><dd>Интернет нужен для загрузки и обновлений</dd></div>
+      <div class="spec-card"><dt><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8m-4-4v4M3 13h18"/></svg>Система</dt><dd><strong>Windows 10 или 11</strong><span>64-битная версия</span></dd></div>
+      <div class="spec-card"><dt><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/><rect x="9" y="9" width="6" height="6" rx="1"/><path d="M9 3v3m6-3v3m-6 12v3m6-3v3M3 9h3m12 0h3m-18 6h3m12 0h3"/></svg>Процессор</dt><dd><strong>Intel или AMD</strong><span>x86-64 с SSE4.2</span></dd></div>
+      <div class="spec-card"><dt><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="17" height="11" rx="2"/><circle cx="13" cy="11.5" r="3"/><path d="M20 9h2v6m-15 2v3m3-3v3m3-3v3"/></svg>Графика</dt><dd><strong>OpenGL 3.3</strong><span>Подойдёт встроенная</span></dd></div>
+      <div class="spec-card"><dt><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="7" width="20" height="10" rx="2"/><path d="M6 17v3m3-3v3m6-3v3m3-3v3M6 10v4m4-4v4m4-4v4m4-4v4"/></svg>Оперативная память</dt><dd><strong>От 4 ГБ</strong><span>Ориентир для версии 0.34</span></dd></div>
+      <div class="spec-card"><dt><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="6" rx="8" ry="3"/><path d="M4 6v12c0 1.7 3.6 3 8 3s8-1.3 8-3V6M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg>Свободное место</dt><dd><strong>300 МБ</strong><span>Для установки одной версии</span></dd></div>
+      <div class="spec-card"><dt><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></svg>Подключение</dt><dd><strong>Интернет</strong><span>Для скачивания и обновлений</span></dd></div>
     </dl>
-    <p class="spec-note">Ориентир для версии 0.34, не результат тестов на слабых ПК. Требования к процессору и графике основаны на <a href="https://docs.godotengine.org/en/4.8/about/system_requirements.html#exported-godot-project">документации Godot 4.8</a>. Каждая дополнительная установленная версия занимает место отдельно.</p>
+    <p class="spec-note"><span>ПРИМЕЧАНИЕ</span><span>Требования ориентировочные, без замеров на слабых ПК. Процессор и графика сверены с <a href="https://docs.godotengine.org/en/4.8/about/system_requirements.html#exported-godot-project">документацией Godot 4.8</a>. Дополнительные версии игры занимают место отдельно.</span></p>
   </section>
   <section class="install" aria-labelledby="install-title"><div><p class="eyebrow">ЗАПУСК / WINDOWS X64</p><h2 id="install-title">Начни с лаунчера</h2><p>С сайта скачивается только лаунчер. Он сам найдёт обновление, скачает и установит игру. Аккаунт не нужен.</p></div><div class="install-info"><span>ИГРА 0.34</span><span>ЛАУНЧЕР 1.3</span></div></section>
 </main>
