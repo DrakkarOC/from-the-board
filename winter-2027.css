@@ -1,0 +1,33 @@
+
+.top .identity {min-height:28px}
+.site-mark {display:block;width:178px;height:25px;flex-shrink:0}
+[hidden].holiday,[hidden].snow-layer {display:none!important}
+.holiday {
+  position:relative;display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:53px;
+  margin-top:14px;padding:8px 13px;border:1px solid #58776d;border-radius:8px;
+  background:linear-gradient(115deg,#273e3a 0,#223733 46%,#24333b 100%);
+}
+.holiday-copy {z-index:1;display:flex;flex-wrap:wrap;align-items:center;gap:4px 9px}
+.holiday-copy strong {color:#ffd69a;font-weight:720;letter-spacing:-.01em}
+.holiday-star {color:#f3c981;text-shadow:0 0 12px #f4c888b0;font-size:1.08rem}
+.holiday-wish {color:#c2d7cf;font-size:.88rem}
+.holiday-garland {display:block;position:absolute;right:110px;top:-8px;width:min(34%,385px);height:45px;opacity:.82;pointer-events:none;filter:drop-shadow(0 1px 5px #ffe4a054)}
+.snow-toggle {z-index:1;border:1px solid #6f9c86;background:#162d30;color:#d9f2e7;border-radius:6px;padding:5px 9px;font:700 .72rem/1.35 var(--mono);white-space:nowrap;cursor:pointer}
+.snow-toggle:hover {background:#31514b}
+.snow-toggle:focus-visible {outline:2px solid #edc68d;outline-offset:3px}
+.snow-layer {position:fixed;inset:0;z-index:2;pointer-events:none;overflow:hidden}
+.snow-layer i {
+  position:absolute;display:block;left:var(--left);top:-14px;width:var(--size);height:var(--size);
+  border-radius:50%;background:#eefbff;opacity:var(--alpha);box-shadow:0 0 4px #bdefff80;
+  animation:ftb-snow var(--fall) var(--delay) linear infinite
+}
+@keyframes ftb-snow {0%{transform:translate3d(0,0,0)}100%{transform:translate3d(var(--drift),calc(100vh + 22px),0)}}
+.seasonal .scene::before {
+  content:"";position:absolute;z-index:1;pointer-events:none;left:19px;right:19px;top:3px;height:15px;opacity:.55;
+  background:radial-gradient(ellipse at 18% 0%,#e0f3f6b8 0 16%,transparent 18%),
+             radial-gradient(ellipse at 64% 0%,#dcf7edb5 0 12%,transparent 14%),
+             radial-gradient(ellipse at 87% 0%,#e0f3f6b8 0 8%,transparent 10%)
+}
+@media (max-width:920px){.holiday-garland{display:none}}
+@media (max-width:590px){.site-mark{width:165px;height:24px}.holiday{margin-top:10px;align-items:flex-start}.holiday-wish{width:100%;font-size:.81rem}}
+@media (prefers-reduced-motion:reduce){.snow-toggle,.snow-layer {display:none!important}}
