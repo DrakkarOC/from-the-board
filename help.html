@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Справка From the board: установка, пайка первой платы, прошивка и диагностика."><title>From the board · Справка</title><link rel="stylesheet" href="./workshop-site.css"></head><body>
+<a class="skip" href="#content">К содержанию</a>
+<header class="top shell">
+  <a class="identity" href="./" aria-label="From the board — главная"><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><rect x="1" y="1" width="24" height="24" rx="4" fill="#192d31" stroke="#78b39b"/><path d="M5 19h4l7-12h5" stroke="#91dab1" fill="none" stroke-width="1.5"/><circle cx="5" cy="19" r="2" fill="#e7bd77"/><circle cx="21" cy="7" r="2" fill="#e7bd77"/></svg><span>FROM THE BOARD</span></a>
+  <nav aria-label="Навигация по сайту"><a class="nav-link" href="./help.html" aria-current="page">Справка</a><a class="nav-link" href="./#contacts">Контакты</a><a class="button" href="./From-the-board-Launcher-1.3.exe" download="From the board Launcher 1.3.exe">Скачать лаунчер <span aria-hidden="true">↓</span></a></nav>
+</header>
+<main class="shell help" id="content">
+  <div class="help-intro"><p class="eyebrow">МАСТЕРСКАЯ / СПРАВКА</p><h1>Справка по игре</h1><p class="lead">От установки до первого сигнала. Здесь базовые приёмы; сложные схемы оставляем тебе.</p>
+  <nav class="jump" aria-label="Разделы справки"><a href="#install">Установка</a><a href="#board">Первая плата</a><a href="#firmware">Прошивка</a><a href="#diagnostics">Диагностика</a></nav></div>
+  <section class="help-panel" id="install"><p class="eyebrow">01 / ЗАПУСК</p><h2>Установи игру</h2><ol class="steps"><li>Скачай лаунчер кнопкой наверху и открой EXE на Windows x64.</li><li>Нажми «Установить». Если игра уже есть, лаунчер предложит обновление.</li><li>Когда установка завершится, нажми «Играть».</li></ol></section>
+  <section class="help-panel" id="board"><p class="eyebrow">02 / МОНТАЖ</p><h2>Собери первую плату</h2><ol class="steps"><li>Открой «Песочница». Для первого знакомства выбери демо-схему в библиотеке «Схемы».</li><li>В режиме «Пайка» щёлкни по двум выводам. Нажми «Запустить», чтобы увидеть сигналы.</li><li>Нажми кнопку на плате и посмотри, как реагирует светодиод.</li></ol>
+  <figure><img src="./signals.webp" alt="Мастерская From the board: плата с проводами и сигналами" width="1280" height="760" loading="lazy"></figure>
+  <details><summary>Видео: мастерская и живой сигнал</summary><video controls preload="none" poster="./workshop.webp" aria-label="Видео: мастерская и живой сигнал"><source src="./workshop.mp4" type="video/mp4"></video></details></section>
+  <section class="help-panel" id="firmware"><p class="eyebrow">03 / КОНТРОЛЛЕР</p><h2>Прошей микроконтроллер</h2><p>Открой прошивку через ПКМ по MCU. Подай питание, подключи LED через резистор к D3 и запиши команды. Код выполняется по кругу:</p><pre><code>write D3 HIGH
+wait 400
+write D3 LOW
+wait 400</code></pre><p>Нажми «Прошить выбранный MCU», затем «Запустить».</p>
+  <details><summary>Видео: прошивка и инструменты</summary><video controls preload="none" poster="./firmware_native.webp" aria-label="Видео: прошивка и инструменты"><source src="./editor.mp4" type="video/mp4"></video></details></section>
+  <section class="help-panel" id="diagnostics"><p class="eyebrow">04 / ДИАГНОСТИКА</p><h2>Если схема не работает</h2><ol class="steps"><li>Проверь питание и GND. Схема без контроллера может запускаться без прошивки.</li><li>Если игра сообщает о сбое, открой «Подробнее» в строке состояния и проверь выделенные контакты.</li><li>Останови симуляцию перед правками. Ctrl+Z отменяет последнее изменение.</li></ol></section>
+</main>
+<footer class="footer shell" id="contacts">
+  <div><p class="eyebrow">СВЯЗЬ / КОНТАКТЫ</p><h2>Написать автору</h2><p>Нашёл баг или хочешь предложить новую деталь? Напиши, что получилось и на какой версии.</p><a class="mail" href="mailto:ggnew404@gmail.com">ggnew404@gmail.com <span aria-hidden="true">↗</span></a></div>
+  <a class="foot-brand" href="./">FROM THE BOARD <span>Мастерская для Windows</span></a>
+</footer>
+</body></html>

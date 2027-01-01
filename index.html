@@ -1,42 +1,63 @@
 <!doctype html>
-<html lang="ru"><head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>From the board · Лаунчер и справочник</title>
-<meta name="description" content="From the board — хардкорная песочница о сборке и программировании плат. Лаунчер и справочник для Windows.">
-<link rel="stylesheet" href="style.css"></head>
-<body><main>
-<header><span>FROM THE BOARD / МАСТЕРСКАЯ</span><span>WINDOWS X64</span></header>
-<h1>From the board</h1>
-<p class="intro">Хардкорная песочница про пайку плат, сигналы и прошивку микроконтроллеров.</p>
-<section class="release" aria-labelledby="latest">
-<h2 id="latest">Скачать для Windows</h2>
-<p>С сайта скачивается только лаунчер. Он проверит обновления, скачает и установит игру. Аккаунт не нужен.</p>
-<a class="download" href="./From-the-board-Launcher-1.3.exe" download="From the board Launcher 1.3.exe">Скачать лаунчер</a>
-<p class="small">Лаунчер 1.3 · игра 0.34</p><p class="small">В 0.34: 30 новых деталей, музыка меню и мастерской, звуки монтажа и диагностики.</p>
-<ol class="steps"><li>Запусти скачанный лаунчер.</li><li>Нажми «Установить», когда появится версия игры.</li><li>После установки нажми «Играть».</li></ol>
-</section>
-<section class="guide" aria-labelledby="guide">
-<h2 id="guide">Книга мастера</h2>
-<p>База для первой сборки. Сложные схемы придумываешь сам.</p>
-<figure><img src="cover.webp" alt="Главное меню From the board" width="1280" height="760" loading="lazy"><figcaption>Главное меню. Выбери «Песочница» для свободной сборки.</figcaption></figure>
-<details open><summary>Посмотри, как устроена мастерская</summary>
-<ol class="steps">
-<li>Открой «Плата → Открыть демо-схему». Слева каталог деталей, по центру монтажное поле.</li>
-<li>В режиме «Пайка» щёлкай по двум выводам. Кнопка «Запустить» включает симуляцию.</li>
-<li>Нажми кнопку на плате и проверь, что светодиод реагирует. При сбое открой «Подробнее».</li>
-</ol>
-<figure><img src="signals.webp" alt="Мастерская From the board при активном сигнале" width="1280" height="760" loading="lazy"></figure>
-<video controls preload="none" poster="workshop.webp" aria-label="Видео: мастерская и живой сигнал"><source src="workshop.mp4" type="video/mp4"></video>
-</details>
-<details><summary>Первая прошивка контроллера</summary>
-<p>Открой прошивку через ПКМ по MCU. Код выполняется по кругу. Для мигания подай питание на MCU, подключи LED через резистор к D3 и запиши команды:</p>
-<pre><code>write D3 HIGH
-wait 400
-write D3 LOW
-wait 400</code></pre>
-<p>Нажми «Прошить выбранный MCU», затем «Запустить».</p>
-<figure><img src="firmware_native.webp" alt="Редактор прошивки From the board" width="1280" height="760" loading="lazy"></figure>
-<video controls preload="none" poster="firmware_native.webp" aria-label="Видео: прошивка и инструменты"><source src="editor.mp4" type="video/mp4"></video>
-</details>
-</section>
-</main></body></html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="From the board — хардкорная песочница про пайку плат, сигналы и прошивку микроконтроллеров. Скачай лаунчер для Windows."><title>From the board · Паяй. Прошивай. Проверяй.</title><link rel="stylesheet" href="./workshop-site.css"><script defer src="./workshop-motion.js"></script></head><body>
+<a class="skip" href="#content">К содержанию</a>
+<header class="top shell">
+  <a class="identity" href="./" aria-label="From the board — главная"><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><rect x="1" y="1" width="24" height="24" rx="4" fill="#192d31" stroke="#78b39b"/><path d="M5 19h4l7-12h5" stroke="#91dab1" fill="none" stroke-width="1.5"/><circle cx="5" cy="19" r="2" fill="#e7bd77"/><circle cx="21" cy="7" r="2" fill="#e7bd77"/></svg><span>FROM THE BOARD</span></a>
+  <nav aria-label="Навигация по сайту"><a class="nav-link" href="./help.html">Справка</a><a class="nav-link" href="#contacts">Контакты</a><a class="button" href="./From-the-board-Launcher-1.3.exe" download="From the board Launcher 1.3.exe">Скачать лаунчер <span aria-hidden="true">↓</span></a></nav>
+</header>
+<main class="shell" id="content">
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero-copy"><p class="eyebrow"><span class="dot"></span> МАСТЕРСКАЯ / WINDOWS X64</p>
+      <h1 id="hero-title"><span class="sr">From the board</span><svg aria-hidden="true" focusable="false" class="wordmark" viewBox="0 0 77 7" width="616" height="56"><path fill="#e7bd77" d="M0 0h.86v.86h-.86zM1 0h.86v.86h-.86zM2 0h.86v.86h-.86zM3 0h.86v.86h-.86zM4 0h.86v.86h-.86zM0 1h.86v.86h-.86zM0 2h.86v.86h-.86zM0 3h.86v.86h-.86zM1 3h.86v.86h-.86zM2 3h.86v.86h-.86zM3 3h.86v.86h-.86zM0 4h.86v.86h-.86zM0 5h.86v.86h-.86zM0 6h.86v.86h-.86zM6 0h.86v.86h-.86zM7 0h.86v.86h-.86zM8 0h.86v.86h-.86zM9 0h.86v.86h-.86zM6 1h.86v.86h-.86zM10 1h.86v.86h-.86zM6 2h.86v.86h-.86zM10 2h.86v.86h-.86zM6 3h.86v.86h-.86zM7 3h.86v.86h-.86zM8 3h.86v.86h-.86zM9 3h.86v.86h-.86zM6 4h.86v.86h-.86zM8 4h.86v.86h-.86zM6 5h.86v.86h-.86zM9 5h.86v.86h-.86zM6 6h.86v.86h-.86zM10 6h.86v.86h-.86zM13 0h.86v.86h-.86zM14 0h.86v.86h-.86zM15 0h.86v.86h-.86zM12 1h.86v.86h-.86zM16 1h.86v.86h-.86zM12 2h.86v.86h-.86zM16 2h.86v.86h-.86zM12 3h.86v.86h-.86zM16 3h.86v.86h-.86zM12 4h.86v.86h-.86zM16 4h.86v.86h-.86zM12 5h.86v.86h-.86zM16 5h.86v.86h-.86zM13 6h.86v.86h-.86zM14 6h.86v.86h-.86zM15 6h.86v.86h-.86zM18 0h.86v.86h-.86zM22 0h.86v.86h-.86zM18 1h.86v.86h-.86zM19 1h.86v.86h-.86zM21 1h.86v.86h-.86zM22 1h.86v.86h-.86zM18 2h.86v.86h-.86zM20 2h.86v.86h-.86zM22 2h.86v.86h-.86zM18 3h.86v.86h-.86zM20 3h.86v.86h-.86zM22 3h.86v.86h-.86zM18 4h.86v.86h-.86zM22 4h.86v.86h-.86zM18 5h.86v.86h-.86zM22 5h.86v.86h-.86zM18 6h.86v.86h-.86zM22 6h.86v.86h-.86z"/><path fill="#86e5b7" d="M27 0h.86v.86h-.86zM28 0h.86v.86h-.86zM29 0h.86v.86h-.86zM30 0h.86v.86h-.86zM31 0h.86v.86h-.86zM29 1h.86v.86h-.86zM29 2h.86v.86h-.86zM29 3h.86v.86h-.86zM29 4h.86v.86h-.86zM29 5h.86v.86h-.86zM29 6h.86v.86h-.86zM33 0h.86v.86h-.86zM37 0h.86v.86h-.86zM33 1h.86v.86h-.86zM37 1h.86v.86h-.86zM33 2h.86v.86h-.86zM37 2h.86v.86h-.86zM33 3h.86v.86h-.86zM34 3h.86v.86h-.86zM35 3h.86v.86h-.86zM36 3h.86v.86h-.86zM37 3h.86v.86h-.86zM33 4h.86v.86h-.86zM37 4h.86v.86h-.86zM33 5h.86v.86h-.86zM37 5h.86v.86h-.86zM33 6h.86v.86h-.86zM37 6h.86v.86h-.86zM39 0h.86v.86h-.86zM40 0h.86v.86h-.86zM41 0h.86v.86h-.86zM42 0h.86v.86h-.86zM43 0h.86v.86h-.86zM39 1h.86v.86h-.86zM39 2h.86v.86h-.86zM39 3h.86v.86h-.86zM40 3h.86v.86h-.86zM41 3h.86v.86h-.86zM42 3h.86v.86h-.86zM39 4h.86v.86h-.86zM39 5h.86v.86h-.86zM39 6h.86v.86h-.86zM40 6h.86v.86h-.86zM41 6h.86v.86h-.86zM42 6h.86v.86h-.86zM43 6h.86v.86h-.86zM48 0h.86v.86h-.86zM49 0h.86v.86h-.86zM50 0h.86v.86h-.86zM51 0h.86v.86h-.86zM48 1h.86v.86h-.86zM52 1h.86v.86h-.86zM48 2h.86v.86h-.86zM52 2h.86v.86h-.86zM48 3h.86v.86h-.86zM49 3h.86v.86h-.86zM50 3h.86v.86h-.86zM51 3h.86v.86h-.86zM48 4h.86v.86h-.86zM52 4h.86v.86h-.86zM48 5h.86v.86h-.86zM52 5h.86v.86h-.86zM48 6h.86v.86h-.86zM49 6h.86v.86h-.86zM50 6h.86v.86h-.86zM51 6h.86v.86h-.86zM55 0h.86v.86h-.86zM56 0h.86v.86h-.86zM57 0h.86v.86h-.86zM54 1h.86v.86h-.86zM58 1h.86v.86h-.86zM54 2h.86v.86h-.86zM58 2h.86v.86h-.86zM54 3h.86v.86h-.86zM58 3h.86v.86h-.86zM54 4h.86v.86h-.86zM58 4h.86v.86h-.86zM54 5h.86v.86h-.86zM58 5h.86v.86h-.86zM55 6h.86v.86h-.86zM56 6h.86v.86h-.86zM57 6h.86v.86h-.86zM61 0h.86v.86h-.86zM62 0h.86v.86h-.86zM63 0h.86v.86h-.86zM60 1h.86v.86h-.86zM64 1h.86v.86h-.86zM60 2h.86v.86h-.86zM64 2h.86v.86h-.86zM60 3h.86v.86h-.86zM61 3h.86v.86h-.86zM62 3h.86v.86h-.86zM63 3h.86v.86h-.86zM64 3h.86v.86h-.86zM60 4h.86v.86h-.86zM64 4h.86v.86h-.86zM60 5h.86v.86h-.86zM64 5h.86v.86h-.86zM60 6h.86v.86h-.86zM64 6h.86v.86h-.86zM66 0h.86v.86h-.86zM67 0h.86v.86h-.86zM68 0h.86v.86h-.86zM69 0h.86v.86h-.86zM66 1h.86v.86h-.86zM70 1h.86v.86h-.86zM66 2h.86v.86h-.86zM70 2h.86v.86h-.86zM66 3h.86v.86h-.86zM67 3h.86v.86h-.86zM68 3h.86v.86h-.86zM69 3h.86v.86h-.86zM66 4h.86v.86h-.86zM68 4h.86v.86h-.86zM66 5h.86v.86h-.86zM69 5h.86v.86h-.86zM66 6h.86v.86h-.86zM70 6h.86v.86h-.86zM72 0h.86v.86h-.86zM73 0h.86v.86h-.86zM74 0h.86v.86h-.86zM75 0h.86v.86h-.86zM72 1h.86v.86h-.86zM76 1h.86v.86h-.86zM72 2h.86v.86h-.86zM76 2h.86v.86h-.86zM72 3h.86v.86h-.86zM76 3h.86v.86h-.86zM72 4h.86v.86h-.86zM76 4h.86v.86h-.86zM72 5h.86v.86h-.86zM76 5h.86v.86h-.86zM72 6h.86v.86h-.86zM73 6h.86v.86h-.86zM74 6h.86v.86h-.86zM75 6h.86v.86h-.86z"/></svg></h1>
+      <p class="hero-tag">Паяй. Прошивай. Проверяй.</p>
+      <p class="lead">Хардкорная 2D-песочница: начни с пустой платы, расставь компоненты, соедини выводы и напиши прошивку для микроконтроллера. Если схема не работает, ищи обрыв или короткое замыкание и пробуй снова.</p>
+      <div class="badges"><span><strong>82</strong> детали</span><span><strong>10</strong> категорий</span><span><strong>0.34</strong> версия игры</span></div>
+    </div>
+    <figure class="scene" aria-hidden="true"><svg class="work-art" viewBox="0 0 490 370" aria-hidden="true" focusable="false">
+  <defs>
+    <pattern id="grid" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#467267"/></pattern>
+    <pattern id="pads" width="15" height="15" patternUnits="userSpaceOnUse"><circle cx="7" cy="7" r="2.1" fill="#a98655"/><circle cx="7" cy="7" r=".8" fill="#112c29"/></pattern>
+    <linearGradient id="pcb" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#28554a"/><stop offset="1" stop-color="#142d2d"/></linearGradient>
+  </defs>
+  <rect x="21" y="19" width="449" height="329" fill="url(#grid)" opacity=".55"/>
+  <path d="M21 43V19h25m399 0h25v24m0 281v24h-25m-399 0H21v-24" fill="none" stroke="#537f72"/>
+  <g fill="none" stroke="#355b57" opacity=".8"><path d="M38 118h41l30-30h63m140 0h61l53-53h33M50 269h49l56-58h73m26 68h81l61-61h61"/><circle cx="172" cy="88" r="4"/><circle cx="228" cy="211" r="4"/><circle cx="396" cy="218" r="4"/></g>
+  <g class="float float-pcb"><g transform="translate(101 98) rotate(-13 135 83)">
+    <rect x="8" y="12" width="270" height="166" rx="13" fill="#091318" opacity=".64"/>
+    <rect width="270" height="166" rx="13" fill="url(#pcb)" stroke="#75aa8d" stroke-width="2"/>
+    <rect x="11" y="11" width="248" height="144" rx="7" fill="url(#pads)" stroke="#416c61"/>
+    <g fill="#111e24" stroke="#b89961" stroke-width="2"><circle cx="17" cy="17" r="5"/><circle cx="253" cy="17" r="5"/><circle cx="17" cy="149" r="5"/><circle cx="253" cy="149" r="5"/></g>
+    <g fill="none" stroke="#c19360" stroke-width="2"><path d="M32 46h47l27 27h14m-88 38h55l26-25h10m28-13h31l27-27h30m-83 43h38l22 17h21"/></g>
+    <path class="spark" d="M32 46h47l27 27h14m31 16h43l22 17h21" stroke="#adf8aa" stroke-width="3" fill="none" stroke-dasharray="11 110"/>
+    <g fill="#cbb28a"><path d="M111 60h8v4h-8zm0 12h8v4h-8zm0 12h8v4h-8zm0 12h8v4h-8zm55-36h9v4h-9zm0 12h9v4h-9zm0 12h9v4h-9zm0 12h9v4h-9z"/></g>
+    <rect x="118" y="54" width="49" height="53" rx="5" fill="#152129" stroke="#8bbba4"/>
+    <path d="M124 60h36m-36 40h36" stroke="#36535a"/><text x="142" y="85" fill="#9de0c1" font-size="12" text-anchor="middle" font-family="monospace">MCU</text>
+    <circle cx="236" cy="45" r="11" fill="#6eef9a" opacity=".13"/><circle class="led" cx="236" cy="45" r="4.5" fill="#b9ffad"/>
+    <text x="36" y="136" fill="#b4c5a6" font-size="10" font-family="monospace">FTB / PCB</text>
+  </g></g>
+  <g class="float float-flask"><g transform="translate(340 227) rotate(13 44 44)">
+    <path d="M36 8h19v27l24 30q4 5 0 11H13q-4-4 0-11l23-30Z" fill="#192c40" stroke="#a9bade" stroke-width="2"/>
+    <path d="M22 58q15-8 26-1t21 2l9 15H15Z" fill="#a88bd0" opacity=".72"/>
+    <path d="M30 7h30v8H30Z" fill="#ccb181" stroke="#776851"/>
+    <circle cx="47" cy="51" r="2.4" fill="#e8c9f9"/><circle cx="38" cy="64" r="2" fill="#e8c9f9"/>
+  </g></g>
+  <g class="float float-resistor"><g transform="translate(365 64) rotate(21)">
+    <path d="M-25 0h40m26 0h21" stroke="#bfb48d" stroke-width="2"/>
+    <rect x="6" y="-10" width="38" height="20" rx="5" fill="#bb915b" stroke="#e1ba80"/>
+    <path d="M14-9V9m8-18V9m9-18V9" stroke="#7b4540" stroke-width="3"/>
+  </g></g>
+</svg><figcaption><span>ПЛАТА / 01</span><span>СИГНАЛ <i></i></span></figcaption></figure>
+  </section>
+  <section class="flow" aria-labelledby="flow-title"><p class="eyebrow">ИЗ ЧЕГО СОСТОИТ ИГРА</p><h2 id="flow-title">От пустой платы до своей схемы</h2>
+  <div class="grid">
+    <article><span>01 / МОНТАЖ</span><h3>Собери плату</h3><p>Выбирай питание, резисторы, датчики или логические элементы. Расставляй детали и соединяй выводы вручную.</p></article>
+    <article><span>02 / ПРОШИВКА</span><h3>Задай логику</h3><p>Прошей выбранный микроконтроллер. Считывай входы, управляй выходом и настраивай задержки.</p></article>
+    <article><span>03 / ДИАГНОСТИКА</span><h3>Проверь сигнал</h3><p>Запусти симуляцию, проследи HIGH и LOW на проводах и исправь ошибки. Готовые схемы дают базу, сложные придумываешь сам.</p></article>
+  </div></section>
+  <section class="install" aria-labelledby="install-title"><div><p class="eyebrow">ЗАПУСК / WINDOWS X64</p><h2 id="install-title">Начни с лаунчера</h2><p>С сайта скачивается только лаунчер. Он сам найдёт обновление, скачает и установит игру. Аккаунт не нужен.</p></div><div class="install-info"><span>ИГРА 0.34</span><span>ЛАУНЧЕР 1.3</span></div></section>
+</main>
+<footer class="footer shell" id="contacts">
+  <div><p class="eyebrow">СВЯЗЬ / КОНТАКТЫ</p><h2>Написать автору</h2><p>Нашёл баг или хочешь предложить новую деталь? Напиши, что получилось и на какой версии.</p><a class="mail" href="mailto:ggnew404@gmail.com">ggnew404@gmail.com <span aria-hidden="true">↗</span></a></div>
+  <a class="foot-brand" href="./">FROM THE BOARD <span>Мастерская для Windows</span></a>
+</footer>
+</body></html>
