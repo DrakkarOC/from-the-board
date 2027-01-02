@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "product": "From the board",
+  "version": "0.34",
+  "file": "From the board 0.34.exe",
+  "bytes": 111053296,
+  "sha256": "3219deb56272815ece51a8b49e66b6fc2f4a57f67d43e841599aa2ca7bbb00f2",
+  "notes": "30 новых компонентов, музыка и звуки мастерской. Всего 82 детали в 10 категориях, новые карточки в Книге мастера.",
+  "archiveBytes": 43978211,
+  "archiveSha256": "bbc597f7d5da6c831c63c28c3bb7617cb5e62cbabe8a6ea5fd00705a28023609",
+  "parts": 4
+}

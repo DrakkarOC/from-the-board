@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "product": "From the board",
+  "version": "0.33",
+  "file": "From the board 0.33.exe",
+  "bytes": 110397416,
+  "sha256": "8e96cdb54f265f4d192dd06504d9d2248c156726ecb5b346afa9af1a9872c68d",
+  "notes": "То же обновление 0.33: новое название и обновлённые материалы справочника.",
+  "archiveBytes": 43004119,
+  "archiveSha256": "c41c7ab871f2ae99f610652b5ed9e23fc7bf1739ba9aea107b8651790caa54ae",
+  "parts": 4
+}

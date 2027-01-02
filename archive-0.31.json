@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "product": "From the board",
+  "version": "0.31",
+  "file": "From the board 0.31.exe",
+  "bytes": 110268512,
+  "sha256": "f53eabff385bc0fd03b8f4513331b21f97ed81c53cf9cedee0ceb4d55333bf42",
+  "notes": "Оригинальная архивная сборка From Plate.",
+  "revision": 0,
+  "archiveBytes": 45093748,
+  "archiveSha256": "80d870cadc7d3e90411666ad79c37baeace52173b85d1ac2ddd721f36eb4ae26",
+  "parts": 4
+}
