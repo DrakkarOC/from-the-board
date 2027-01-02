@@ -13,7 +13,7 @@
 <div class="snow-layer" data-snow aria-hidden="true" hidden></div>
 <main class="shell help" id="content">
   <section class="hero help-hero" aria-labelledby="help-title">
-  <div class="hero-copy"><p class="eyebrow">МАСТЕРСКАЯ / СПРАВКА / АЛЬФА 0.36a</p><h1 id="help-title">Справка по игре</h1><p class="hero-tag">От установки до первого сигнала.</p><p class="lead">Как собрать и запустить первую плату, прошить контроллер и найти ошибку. Сложные схемы придумываешь сам.</p>
+  <div class="hero-copy"><p class="eyebrow">МАСТЕРСКАЯ / СПРАВКА / АЛЬФА 0.37</p><h1 id="help-title">Справка по игре</h1><p class="hero-tag">От установки до первого сигнала.</p><p class="lead">Как собрать и запустить первую плату, прошить контроллер и найти ошибку. Сложные схемы придумываешь сам.</p>
   <nav class="jump" aria-label="Разделы справки"><a href="#install">Установка</a><a href="#board">Первая плата</a><a href="#firmware">Прошивка</a><a href="#diagnostics">Диагностика</a></nav></div>
 <figure class="scene" aria-hidden="true"><svg class="work-art" viewBox="0 0 490 370" aria-hidden="true" focusable="false">
   <defs>
@@ -51,7 +51,7 @@
 </svg><figcaption><span>ПЛАТА / 01</span><span>СИГНАЛ <i></i></span></figcaption></figure>
 </section>
   <section class="help-panel" id="install"><p class="eyebrow">01 / ЗАПУСК</p><h2>Установи игру</h2><p>Перед установкой сверь <a href="./#requirements">системные требования</a>.</p><ol class="steps"><li>Скачай лаунчер кнопкой наверху и открой EXE на Windows x64.</li><li>Нажми «Установить». Если игра уже есть, лаунчер предложит обновление.</li><li>Когда установка завершится, нажми «Играть».</li></ol></section>
-  <section class="help-panel" id="board"><p class="eyebrow">02 / МОНТАЖ</p><h2>Собери первую плату</h2><ol class="steps"><li>Открой «Песочница». Для первого знакомства выбери демо-схему в библиотеке «Схемы».</li><li>В режиме «Пайка» щёлкни по двум выводам. Нажми «Запустить», чтобы увидеть сигналы.</li><li>Нажми кнопку на плате и посмотри, как реагирует светодиод.</li></ol>
+  <section class="help-panel" id="board"><p class="eyebrow">02 / МОНТАЖ</p><h2>Собери первую плату</h2><ol class="steps"><li>Открой «Песочница». Для первого знакомства выбери «Схемы → Схемы приложения → Одиночные платы».</li><li>В режиме «Пайка» щёлкни по двум выводам. Нажми «Запустить», чтобы увидеть сигналы.</li><li>Нажми кнопку на плате и посмотри, как реагирует светодиод.</li></ol><p>Для связи между платами открой «Схемы → Схемы приложения → Две платы». «Запустить» проверяет весь стол. ПКМ → «Проверить плату» запускает одну выбранную плату.</p>
   <figure><img src="./signals.webp" alt="Мастерская From the board: плата с проводами и сигналами" width="1280" height="760" loading="lazy"></figure>
   <details><summary>Видео: мастерская и живой сигнал</summary><video controls preload="none" poster="./workshop.webp" aria-label="Видео: мастерская и живой сигнал"><source src="./workshop.mp4" type="video/mp4"></video></details></section>
   <section class="help-panel" id="firmware"><p class="eyebrow">03 / КОНТРОЛЛЕР</p><h2>Прошей микроконтроллер</h2><p>Открой прошивку через ПКМ по MCU. Подай питание, подключи LED через резистор к D3 и запиши команды. Код выполняется по кругу:</p><pre><code>write D3 HIGH
